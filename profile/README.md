@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/banner.jpg" width="100%" alt="Go Impatient · 青色 G 刀锋标识">
+  <img src="assets/banner-slogan.jpg" width="100%" alt="Go Impatient — Get going. Build in Go.">
 </p>
 
-Go 快学。汇集 Go 学习资料、示例和项目。
+汇集 Go 学习资料、示例和项目。
 
 Go learning resources, examples, and projects.
 
